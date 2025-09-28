@@ -1,0 +1,123 @@
+body{
+  font-family: Arial;
+  margin: 0;
+
+}
+
+.main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  
+}
+
+.header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #1B3C53;
+  color: white;
+  width: 100%;
+  padding: 30px;
+}
+
+#heading{
+  margin-bottom: 0;
+}
+
+.ABOUT-ME , .Education, .Skills, .Project, .Contact{
+  width: 1300px;
+  padding: 30px;
+  margin: 10px;
+  border-radius: 6px;
+  transition: box-shadow 0.2s;
+}
+
+
+.ABOUT-ME:hover,
+.Education:hover,
+.Skills:hover,
+.Project:hover
+{
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+}
+.Contact:hover{
+  box-shadow: 0px 0px 10px rgba(5, 42, 76, 0.7);
+}
+
+
+.ABOUT-ME{
+  background-color:#D2C1B6;
+}
+.Education{
+  background-color: rgb(247, 165, 165);
+ 
+  background-color: #F7A5A5;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers all edu-item divs */
+}
+
+.Skills{
+  background-color: #FFDBB6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.Project{
+  background-color:  rgb(215, 253, 215);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.Contact{
+    background-color: rgb(56, 54, 51);
+    color: white;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.edu-item{
+  background-color: rgb(237, 204, 204);
+  margin-top: 10px;
+  width: 300px;
+  border-radius: 4px;
+  padding: 10px;
+  /* box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); */
+  transition: box-shadow 0.2s;
+}
+.edu-item:hover{
+    box-shadow: 0px 0px 10px rgba(229, 94, 94, 0.8);
+}
+
+.skill-item{
+  background-color: #ffc992;
+  margin-top: 10px;
+  width: 300px;
+  border-radius: 4px;
+  padding: 10px;
+  /* box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); */
+    transition: box-shadow 0.2s;
+}
+.skill-item:hover{
+  box-shadow: 0px 0px 10px rgba(222, 169, 71, 0.8);
+}
+.pr-item{
+  background-color: rgb(189, 251, 189);
+  margin-top: 10px;
+  width: 500px;
+  border-radius: 4px;
+  padding: 10px;
+  /* box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3); */
+    transition: box-shadow 0.2s;
+}
+.pr-item:hover{
+  box-shadow: 0px 0px 10px rgba(134, 230, 156, 0.8);
+}
+
+.cm-item{
+
+}
